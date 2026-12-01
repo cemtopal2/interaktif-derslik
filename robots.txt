@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cemtopal2.github.io/interaktif-derslik/sitemap.xml
